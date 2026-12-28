@@ -501,31 +501,26 @@ skinLayer.style.opacity='0.22';hairLayer.style.opacity='0.42';outfitLayer.style.
  const random=document.getElementById('nxRandom');if(random)random.addEventListener('click',()=>setTimeout(()=>refresh('skin'),220),true);
  if(img.complete)refresh('skin');else img.addEventListener('load',()=>refresh('skin'),{once:true});
 })();
-</script>
-<script>/* NEXARIUM 4.1.3 — persistent save safety net */(()=>{const flush=()=>{try{if(typeof window.__nxActiveSave==='function')window.__nxActiveSave();}catch(e){console.error('Nexarium autosave flush failed',e);}};window.addEventListener('pagehide',flush);window.addEventListener('beforeunload',flush);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flush();});setInterval(flush,5000);})();</script>
-</style>
-</head>
-<body>
 
-...the rest of your game...
+/* NEXARIUM 4.1.3 — persistent save safety net */(()=>{const flush=()=>{try{if(typeof window.__nxActiveSave==='function')window.__nxActiveSave();}catch(e){console.error('Nexarium autosave flush failed',e);}};window.addEventListener('pagehide',flush);window.addEventListener('beforeunload',flush);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')flush();});setInterval(flush,5000);})();</scrip
 
-<style id="nx-character-layer-repair">
-#nexariumOnboarding {
-  z-index: 2001 !important;
-  pointer-events: auto !important;
-}
-#nexariumOnboarding .nx-controls,
-#nexariumOnboarding .nx-controls *,
-#nexariumOnboarding .nx-options button,
-#nexariumOnboarding .nx-actions button {
-  pointer-events: auto !important;
-}
-#nexariumOnboarding button {
-  position: relative;
-  touch-action: manipulation;
-}
+  
+  </body>
+</html>
+
+
+
+</body>
+</html>
+
+
+</body>
+</html>
+  
+  
+
 </style>
 
 </body>
 </html>
-</body></html>
+</body></html
